@@ -128,9 +128,9 @@
       "region": "Europe",
       "filename": "denmark_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/denmark/denmark_gmapsupp.img",
-      "md5": "0224db90edc77c031bad47f29f3ce079",
+      "md5": "103d5a3020c5baaaede5b7efe1c7c9f2",
       "size": "249 MB",
-      "build": "24.11.2026",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -150,9 +150,9 @@
       "region": "Europe",
       "filename": "faroe-islands_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/faroe-islands/faroe-islands_gmapsupp.img",
-      "md5": "01c14d32e9da461de30fed16406495a0",
+      "md5": "f25807f98d855250d4a4dbcddec6f666",
       "size": "5 MB",
-      "build": "24.11.2026",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -161,9 +161,9 @@
       "region": "Europe",
       "filename": "finland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/finland/finland_gmapsupp.img",
-      "md5": "6e9a4dd32383797a85d4635bb7bc6311",
-      "size": "483 MB",
-      "build": "24.11.2026",
+      "md5": "28ae00f3e29aa061f939dc499dcb43d9",
+      "size": "484 MB",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -172,9 +172,9 @@
       "region": "Europe",
       "filename": "france_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/france/france_gmapsupp.img",
-      "md5": "4f71d595c0e9a939dda1be122bcb6e9c",
-      "size": "2351 MB",
-      "build": "24.11.2026",
+      "md5": "a0aa4faf2737f2a4d76f430f326f0a3a",
+      "size": "2352 MB",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -718,9 +718,9 @@
       "region": "Asia",
       "filename": "kyrgyzstan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/kyrgyzstan/kyrgyzstan_gmapsupp.img",
-      "md5": "f47ed8e4dab0a6d8e8fc0509697e23db",
-      "size": "54 MB",
-      "build": "03.11.2026",
+      "md5": "6f92c7daa2ffec03c80a4ec1436f6d98",
+      "size": "55 MB",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -861,9 +861,9 @@
       "region": "Asia",
       "filename": "tajikistan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/tajikistan/tajikistan_gmapsupp.img",
-      "md5": "6e0ec95927da78f2a4bfe2d5e89b10d0",
+      "md5": "a795d84917d997680238e99b4861c0f2",
       "size": "34 MB",
-      "build": "03.11.2026",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
@@ -905,9 +905,9 @@
       "region": "Asia",
       "filename": "uzbekistan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/uzbekistan/uzbekistan_gmapsupp.img",
-      "md5": "9b7763b2bee1afe6bb54c284500e1eb8",
-      "size": "103 MB",
-      "build": "03.11.2026",
+      "md5": "ee31975b05d9433ad35a3c07cefe2e89",
+      "size": "104 MB",
+      "build": "01.12.2026",
       "status": "available"
     },
     {
