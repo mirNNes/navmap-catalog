@@ -315,9 +315,9 @@
       "region": "Europe",
       "filename": "lithuania_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/lithuania/lithuania_gmapsupp.img",
-      "md5": "cbc2392996ec80252117b2ea671a73e1",
+      "md5": "b63d20bde716e59e5d2aea6ac69a2377",
       "size": "134 MB",
-      "build": "06.11.2026",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
@@ -392,9 +392,9 @@
       "region": "Europe",
       "filename": "netherlands_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/netherlands/netherlands_gmapsupp.img",
-      "md5": "ae6fdcaa04e5f593779b6c4b52490fd1",
-      "size": "489 MB",
-      "build": "26.11.2026",
+      "md5": "fc10f9a13c42dcbfd2b8439a1dbe857c",
+      "size": "490 MB",
+      "build": "03.12.2026",
       "status": "available"
     },
     {
@@ -403,9 +403,9 @@
       "region": "Europe",
       "filename": "norway_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/norway/norway_gmapsupp.img",
-      "md5": "f87ba5a67b77fe0fb7b47b48e28fe5a8",
-      "size": "691 MB",
-      "build": "26.11.2026",
+      "md5": "ce916eb4f128841752b6345eeb86715f",
+      "size": "692 MB",
+      "build": "03.12.2026",
       "status": "available"
     },
     {
@@ -414,9 +414,9 @@
       "region": "Europe",
       "filename": "poland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/poland/poland_gmapsupp.img",
-      "md5": "c8bd535d26ee54401bf735027a336483",
-      "size": "1177 MB",
-      "build": "27.11.2026",
+      "md5": "59b215fc946334eb9f98157576a54ea6",
+      "size": "1179 MB",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
@@ -817,9 +817,9 @@
       "region": "Asia",
       "filename": "south-korea_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/south-korea/south-korea_gmapsupp.img",
-      "md5": "e98bc74377906a7ef2656b6ed72f76e9",
+      "md5": "e74ffd076eed1264bef343fd702dffee",
       "size": "259 MB",
-      "build": "26.11.2026",
+      "build": "03.12.2026",
       "status": "available"
     },
     {
@@ -971,9 +971,9 @@
       "region": "Africa",
       "filename": "madagascar_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/madagascar/madagascar_gmapsupp.img",
-      "md5": "abd10137c2c424f9cf97e5247df5d449",
+      "md5": "61b48cd3a416cee84afa13d10c7188ab",
       "size": "244 MB",
-      "build": "05.11.2026",
+      "build": "03.12.2026",
       "status": "available"
     },
     {
@@ -982,9 +982,9 @@
       "region": "Africa",
       "filename": "mauritius_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/mauritius/mauritius_gmapsupp.img",
-      "md5": "7bf4e4bd2da33813cde1f7a7c4181817",
+      "md5": "4271ac940f9c1e595c17a2724825cc42",
       "size": "8 MB",
-      "build": "05.11.2026",
+      "build": "03.12.2026",
       "status": "available"
     },
     {
