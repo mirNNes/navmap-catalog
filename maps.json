@@ -227,9 +227,9 @@
       "region": "Europe",
       "filename": "hungary_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/hungary/hungary_gmapsupp.img",
-      "md5": "1a84db5d1a9bb24da723c0dc5800422b",
+      "md5": "169ac2ffda58ae2d1bba74e02ee3dd4d",
       "size": "208 MB",
-      "build": "28.11.2026",
+      "build": "05.12.2026",
       "status": "available"
     },
     {
@@ -480,9 +480,9 @@
       "region": "Europe",
       "filename": "slovenia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/slovenia/slovenia_gmapsupp.img",
-      "md5": "1148ac9b9a5a5cad0339ef572954341e",
+      "md5": "be8ef3e065c8b220eb869a929aea264b",
       "size": "134 MB",
-      "build": "28.11.2026",
+      "build": "05.12.2026",
       "status": "available"
     },
     {
@@ -502,9 +502,9 @@
       "region": "Europe",
       "filename": "sweden_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/sweden/sweden_gmapsupp.img",
-      "md5": "d4edd58fc08d06d8b2cdf87d32a8c147",
-      "size": "606 MB",
-      "build": "28.11.2026",
+      "md5": "bb2e97bcffe4dd75fafc10062b5c8bb2",
+      "size": "642 MB",
+      "build": "05.12.2026",
       "status": "available"
     },
     {
@@ -619,9 +619,9 @@
       "region": "Asia",
       "filename": "gcc-states_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/gcc-states/gcc-states_gmapsupp.img",
-      "md5": "75475f4c52d3d69457f6cb69f0837327",
-      "size": "267 MB",
-      "build": "31.10.2026",
+      "md5": "a2b56ab24e689ca95a17debcb61817f0",
+      "size": "268 MB",
+      "build": "05.12.2026",
       "status": "available"
     },
     {
@@ -707,9 +707,9 @@
       "region": "Asia",
       "filename": "kazakhstan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/kazakhstan/kazakhstan_gmapsupp.img",
-      "md5": "1acf9245c057fe1d86652026cfd30f36",
-      "size": "161 MB",
-      "build": "21.11.2026",
+      "md5": "95cc07a3098be0552a97899e8dca2a96",
+      "size": "163 MB",
+      "build": "05.12.2026",
       "status": "available"
     },
     {
@@ -1059,9 +1059,9 @@
       "region": "North America",
       "filename": "canada_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/canada/canada_gmapsupp.img",
-      "md5": "dbe6412a9039a0bb4bb65235eb90f827",
+      "md5": "89c04e6b3b1a902cc4f703eb994a6d7e",
       "size": "2906 MB",
-      "build": "27.11.2026",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
@@ -1070,9 +1070,9 @@
       "region": "North America",
       "filename": "florida_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/florida/florida_gmapsupp.img",
-      "md5": "3306209dda6b4f4764fd995733933a8e",
-      "size": "500 MB",
-      "build": "06.11.2026",
+      "md5": "eca631331ba109521b293c0367e92bf8",
+      "size": "502 MB",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
@@ -1081,9 +1081,9 @@
       "region": "North America",
       "filename": "greenland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/greenland/greenland_gmapsupp.img",
-      "md5": "64c8510ba8ced573d1f25b797982509a",
+      "md5": "947c4ed58d030ca1e688f74bc6689790",
       "size": "22 MB",
-      "build": "06.11.2026",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
@@ -1103,9 +1103,9 @@
       "region": "North America",
       "filename": "new-york_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/new-york/new-york_gmapsupp.img",
-      "md5": "5d2dc843caf17016c621943fa6040e16",
+      "md5": "8a41e2767a08b42ee162fc412e35eef6",
       "size": "278 MB",
-      "build": "27.11.2026",
+      "build": "04.12.2026",
       "status": "available"
     },
     {
