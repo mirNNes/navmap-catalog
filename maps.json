@@ -535,9 +535,9 @@
       "region": "Europe",
       "filename": "ukraine_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/ukraine/ukraine_gmapsupp.img",
-      "md5": "c252bc7c1c4daf504ad7ce372f3844f0",
-      "size": "575 MB",
-      "build": "15.11.2026",
+      "md5": "9c15605074e6eb8b6844bc964666fee7",
+      "size": "576 MB",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
@@ -597,9 +597,9 @@
       "region": "Asia",
       "filename": "cambodia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/cambodia/cambodia_gmapsupp.img",
-      "md5": "498a402f141a6ea00ec38ef90f417137",
+      "md5": "1821035e0069d01ea67da360d5eece2c",
       "size": "38 MB",
-      "build": "01.11.2026",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
@@ -630,9 +630,9 @@
       "region": "Asia",
       "filename": "india_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/india/india_gmapsupp.img",
-      "md5": "3454420b100cc765b66f77fe9360860a",
-      "size": "1583 MB",
-      "build": "29.11.2026",
+      "md5": "4237504d1aa27adc52adcbd5305ae4ba",
+      "size": "1584 MB",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
@@ -641,9 +641,9 @@
       "region": "Asia",
       "filename": "indonesia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/indonesia/indonesia_gmapsupp.img",
-      "md5": "382de618080059388fd1fd06d9ff2b53",
-      "size": "1197 MB",
-      "build": "29.11.2026",
+      "md5": "60c4258f1dee925cb37e82dc4e5c5918",
+      "size": "1198 MB",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
@@ -674,9 +674,9 @@
       "region": "Asia",
       "filename": "israel-and-palestine_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/israel-and-palestine/israel-and-palestine_gmapsupp.img",
-      "md5": "33bf9af077fdb67d02492d59141ae99a",
-      "size": "82 MB",
-      "build": "01.11.2026",
+      "md5": "28c4a2dc5848738c8e688635c1e2c87e",
+      "size": "83 MB",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
@@ -773,9 +773,9 @@
       "region": "Asia",
       "filename": "myanmar_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/myanmar/myanmar_gmapsupp.img",
-      "md5": "93137d1031d3ecb5ee44d34c1675c683",
-      "size": "212 MB",
-      "build": "29.11.2026",
+      "md5": "5d9251208fd50ffa4c10b37e43cd3b1f",
+      "size": "213 MB",
+      "build": "06.12.2026",
       "status": "available"
     },
     {
