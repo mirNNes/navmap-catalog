@@ -73,9 +73,9 @@
       "region": "Europe",
       "filename": "bosnia-herzegovina_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/bosnia-herzegovina/bosnia-herzegovina_gmapsupp.img",
-      "md5": "f52bb033544c8f2207555d6675a83616",
-      "size": "95 MB",
-      "build": "03.11.2026",
+      "md5": "110e37de15cdd1f3a6cb1ba9470beb62",
+      "size": "96 MB",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
@@ -95,9 +95,9 @@
       "region": "Europe",
       "filename": "croatia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/croatia/croatia_gmapsupp.img",
-      "md5": "2103ba3f3a1c650b431f29055cece12e",
-      "size": "126 MB",
-      "build": "24.11.2026",
+      "md5": "a5060bc70d3c35f69d301e0561e931ae",
+      "size": "127 MB",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
@@ -128,9 +128,9 @@
       "region": "Europe",
       "filename": "denmark_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/denmark/denmark_gmapsupp.img",
-      "md5": "103d5a3020c5baaaede5b7efe1c7c9f2",
+      "md5": "20c54b558d02ce36f36de71b073633cd",
       "size": "249 MB",
-      "build": "01.12.2026",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
@@ -150,9 +150,9 @@
       "region": "Europe",
       "filename": "faroe-islands_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/faroe-islands/faroe-islands_gmapsupp.img",
-      "md5": "f25807f98d855250d4a4dbcddec6f666",
+      "md5": "30dda66d1e28e0484212d12e9868eb2d",
       "size": "5 MB",
-      "build": "01.12.2026",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
@@ -161,9 +161,9 @@
       "region": "Europe",
       "filename": "finland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/finland/finland_gmapsupp.img",
-      "md5": "28ae00f3e29aa061f939dc499dcb43d9",
-      "size": "484 MB",
-      "build": "01.12.2026",
+      "md5": "19cbc0291cf5e8b1de97ff46944e6b21",
+      "size": "485 MB",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
@@ -172,9 +172,9 @@
       "region": "Europe",
       "filename": "france_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/france/france_gmapsupp.img",
-      "md5": "a0aa4faf2737f2a4d76f430f326f0a3a",
-      "size": "2352 MB",
-      "build": "01.12.2026",
+      "md5": "7b4afd34a56a95a2387b180907916489",
+      "size": "2355 MB",
+      "build": "08.12.2026",
       "status": "available"
     },
     {
