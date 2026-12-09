@@ -183,9 +183,9 @@
       "region": "Europe",
       "filename": "georgia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/georgia/georgia_gmapsupp.img",
-      "md5": "f96ff4f05ae308ef6861d5c8025d684b",
-      "size": "64 MB",
-      "build": "25.11.2026",
+      "md5": "f3aba43bbde3c5afc752764512c4fa2b",
+      "size": "65 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -194,9 +194,9 @@
       "region": "Europe",
       "filename": "germany_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/germany/germany_gmapsupp.img",
-      "md5": "4dc15aab777febb190bfbdc4b094f9ce",
-      "size": "2494 MB",
-      "build": "25.11.2026",
+      "md5": "5605365e036760699645f24a3723a711",
+      "size": "2498 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -238,9 +238,9 @@
       "region": "Europe",
       "filename": "iceland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/iceland/iceland_gmapsupp.img",
-      "md5": "e14fcd0ee84eba67cd01fa6bebc15629",
+      "md5": "ff627b58847f42d0538cc8c1c2fa9c3b",
       "size": "35 MB",
-      "build": "25.11.2026",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -249,9 +249,9 @@
       "region": "Europe",
       "filename": "ireland-and-northern-ireland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/ireland-and-northern-ireland/ireland-and-northern-ireland_gmapsupp.img",
-      "md5": "0545043a4570b1ec7d2812251ab93129",
-      "size": "303 MB",
-      "build": "04.11.2026",
+      "md5": "df1f0160d65720c14c7f530d22922988",
+      "size": "305 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -260,9 +260,9 @@
       "region": "Europe",
       "filename": "isle-of-man_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/isle-of-man/isle-of-man_gmapsupp.img",
-      "md5": "aa67c0bdda1741c3e275762a0d5bd05d",
+      "md5": "14fdba2c99997c3704b85c65a22ebc6d",
       "size": "4 MB",
-      "build": "04.11.2026",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -271,9 +271,9 @@
       "region": "Europe",
       "filename": "italy_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/italy/italy_gmapsupp.img",
-      "md5": "7e32775ea3f4df9e44c0f791452c6fa3",
-      "size": "1200 MB",
-      "build": "25.11.2026",
+      "md5": "e5fdc3970abae2988ea8eb9080cb656a",
+      "size": "1201 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -293,9 +293,9 @@
       "region": "Europe",
       "filename": "latvia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/latvia/latvia_gmapsupp.img",
-      "md5": "f02925c2ecad8a1213122b581dde6bbe",
-      "size": "84 MB",
-      "build": "04.11.2026",
+      "md5": "198aabf178d0f5999db43e2273253581",
+      "size": "85 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -795,9 +795,9 @@
       "region": "Asia",
       "filename": "philippines_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/philippines/philippines_gmapsupp.img",
-      "md5": "da9c2695933d6f3ea68778ab6250f4b8",
-      "size": "383 MB",
-      "build": "04.11.2026",
+      "md5": "0689d21af849e3313897851acb88b779",
+      "size": "384 MB",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
@@ -839,9 +839,9 @@
       "region": "Asia",
       "filename": "syria_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/syria/syria_gmapsupp.img",
-      "md5": "bc77496b982ea47c445c1dd4c24bf4ed",
+      "md5": "67a265332146d1987eae4c11c7da7f2d",
       "size": "67 MB",
-      "build": "25.11.2026",
+      "build": "09.12.2026",
       "status": "available"
     },
     {
