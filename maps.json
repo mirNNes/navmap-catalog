@@ -227,9 +227,9 @@
       "region": "Europe",
       "filename": "hungary_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/hungary/hungary_gmapsupp.img",
-      "md5": "169ac2ffda58ae2d1bba74e02ee3dd4d",
+      "md5": "8b86265d54a681f191e2df2c41f3c520",
       "size": "208 MB",
-      "build": "05.12.2026",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -447,9 +447,9 @@
       "region": "Europe",
       "filename": "russian-federation_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/russian-federation/russian-federation_gmapsupp.img",
-      "md5": "427c476d71c1d22cab54a6f2ec650da5",
-      "size": "2701 MB",
-      "build": "28.11.2026",
+      "md5": "8b7286268eb2231c8a547120d82e85e1",
+      "size": "2707 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -458,9 +458,9 @@
       "region": "Europe",
       "filename": "serbia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/serbia/serbia_gmapsupp.img",
-      "md5": "4183b6dd3facd41097c5711fa22942ae",
-      "size": "125 MB",
-      "build": "28.11.2026",
+      "md5": "6b5a6ac5205b853d5aae6a6d46109056",
+      "size": "126 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -469,9 +469,9 @@
       "region": "Europe",
       "filename": "slovakia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/slovakia/slovakia_gmapsupp.img",
-      "md5": "3d89c26fc86ee083eaa53f9930bddead",
+      "md5": "f9cbe142e272f28d46900d164f423275",
       "size": "174 MB",
-      "build": "28.11.2026",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -480,9 +480,9 @@
       "region": "Europe",
       "filename": "slovenia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/slovenia/slovenia_gmapsupp.img",
-      "md5": "be8ef3e065c8b220eb869a929aea264b",
+      "md5": "b4a94be20292337ffc5695b61f68f31b",
       "size": "134 MB",
-      "build": "05.12.2026",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -491,9 +491,9 @@
       "region": "Europe",
       "filename": "spain_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/spain/spain_gmapsupp.img",
-      "md5": "f067b29bad5db89564ab0b038d674c48",
-      "size": "897 MB",
-      "build": "28.11.2026",
+      "md5": "8fbdd3001449f978c68bad56b1bcc96d",
+      "size": "899 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -502,9 +502,9 @@
       "region": "Europe",
       "filename": "sweden_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/sweden/sweden_gmapsupp.img",
-      "md5": "bb2e97bcffe4dd75fafc10062b5c8bb2",
-      "size": "642 MB",
-      "build": "05.12.2026",
+      "md5": "94047563b7536a57d07b507dfcc5d50a",
+      "size": "668 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -619,9 +619,9 @@
       "region": "Asia",
       "filename": "gcc-states_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/gcc-states/gcc-states_gmapsupp.img",
-      "md5": "a2b56ab24e689ca95a17debcb61817f0",
-      "size": "268 MB",
-      "build": "05.12.2026",
+      "md5": "84072ab9d43ca64a0e4588606a09ea2a",
+      "size": "269 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -707,9 +707,9 @@
       "region": "Asia",
       "filename": "kazakhstan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/kazakhstan/kazakhstan_gmapsupp.img",
-      "md5": "95cc07a3098be0552a97899e8dca2a96",
-      "size": "163 MB",
-      "build": "05.12.2026",
+      "md5": "245df2052b1b6d03a522dde33cb3de27",
+      "size": "164 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -806,9 +806,9 @@
       "region": "Asia",
       "filename": "russian-federation_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/russian-federation/russian-federation_gmapsupp.img",
-      "md5": "427c476d71c1d22cab54a6f2ec650da5",
-      "size": "2701 MB",
-      "build": "28.11.2026",
+      "md5": "8b7286268eb2231c8a547120d82e85e1",
+      "size": "2707 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -1191,9 +1191,9 @@
       "region": "Central America",
       "filename": "central-america_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/central-america/central-america/central-america_gmapsupp.img",
-      "md5": "7d38a46910905d14fcf67d3d2ce0355f",
-      "size": "523 MB",
-      "build": "31.10.2026",
+      "md5": "85249e02bf0f3a3282b6a40b09d7619d",
+      "size": "525 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
@@ -1202,9 +1202,9 @@
       "region": "South America",
       "filename": "south-america_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/south-america/south-america/south-america_gmapsupp.img",
-      "md5": "2c54e134e1361a59ae9bd186a0676233",
-      "size": "2924 MB",
-      "build": "21.11.2026",
+      "md5": "ffcd042f3b33f255f6c6b992d17353c6",
+      "size": "2941 MB",
+      "build": "12.12.2026",
       "status": "available"
     },
     {
