@@ -7,9 +7,9 @@
       "region": "Europe",
       "filename": "albania_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/albania/albania_gmapsupp.img",
-      "md5": "b6dd9af71bc627ca8e5bcc4056e53459",
+      "md5": "0b3b6ab6ffeec896299abeed71f0ff09",
       "size": "35 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -18,9 +18,9 @@
       "region": "Europe",
       "filename": "andorra_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/andorra/andorra_gmapsupp.img",
-      "md5": "e7b1f0e14d171253b80493fefba793d7",
+      "md5": "15faded534dc31009aad1673d8278727",
       "size": "2 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -29,9 +29,9 @@
       "region": "Europe",
       "filename": "austria_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/austria/austria_gmapsupp.img",
-      "md5": "4b69ae963ab1996beaa97020546d3ded",
-      "size": "423 MB",
-      "build": "30.11.2026",
+      "md5": "43f16c543ac57f5af732cc2cacd81894",
+      "size": "424 MB",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -40,9 +40,9 @@
       "region": "Europe",
       "filename": "azores_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/azores/azores_gmapsupp.img",
-      "md5": "3cf9c0eef2847f25385e524bbca68730",
+      "md5": "2398dd80ab827d74623017af8a952508",
       "size": "10 MB",
-      "build": "30.11.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -51,9 +51,9 @@
       "region": "Europe",
       "filename": "belarus_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/belarus/belarus_gmapsupp.img",
-      "md5": "57106c82ba7dce97cabb496d092613e3",
+      "md5": "50cb66dd0a42fd624515d415140d65c1",
       "size": "231 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -62,9 +62,9 @@
       "region": "Europe",
       "filename": "belgium_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/belgium/belgium_gmapsupp.img",
-      "md5": "259e24de29f62837280035646f235d50",
+      "md5": "6166e86dbc6be640e72d9c82016777a1",
       "size": "287 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -84,9 +84,9 @@
       "region": "Europe",
       "filename": "bulgaria_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/bulgaria/bulgaria_gmapsupp.img",
-      "md5": "9a5a0e33567ba16188636fa59b908f0b",
-      "size": "119 MB",
-      "build": "30.11.2026",
+      "md5": "ef6158dd216bd91f689b3f3d4b804265",
+      "size": "120 MB",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -117,9 +117,9 @@
       "region": "Europe",
       "filename": "czech-republic_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/czech-republic/czech-republic_gmapsupp.img",
-      "md5": "dcf43a6248faba923706a38e8f9e21ec",
-      "size": "393 MB",
-      "build": "30.11.2026",
+      "md5": "46acbcd6e08940218258bc87527b24d6",
+      "size": "394 MB",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -564,9 +564,9 @@
       "region": "Asia",
       "filename": "armenia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/armenia/armenia_gmapsupp.img",
-      "md5": "566a5da8979c373417d82b2e548db995",
+      "md5": "d7083ef59b7739f490c9b53f77868e47",
       "size": "33 MB",
-      "build": "30.11.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -927,9 +927,9 @@
       "region": "Africa",
       "filename": "botswana_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/botswana/botswana_gmapsupp.img",
-      "md5": "98ce774f17b18d767af7f180ac1fe6de",
+      "md5": "44055991e8c77e9cf6df6033fc3ae9d5",
       "size": "53 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -938,9 +938,9 @@
       "region": "Africa",
       "filename": "canary-islands_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/canary-islands/canary-islands_gmapsupp.img",
-      "md5": "6489b860185d91465c05246c1d836087",
+      "md5": "e3fd17805b9610d4f398d47687d7e4c5",
       "size": "35 MB",
-      "build": "30.11.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -993,9 +993,9 @@
       "region": "Africa",
       "filename": "morocco_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/morocco/morocco_gmapsupp.img",
-      "md5": "8334052624b3dbb12d56ec5986f0abc6",
+      "md5": "86f16055b9b36b1003ea87034908e68a",
       "size": "147 MB",
-      "build": "30.11.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -1004,9 +1004,9 @@
       "region": "Africa",
       "filename": "namibia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/namibia/namibia_gmapsupp.img",
-      "md5": "dc63508d5ebe0abe564c767d0e7336e5",
+      "md5": "288d53f78439742c47da27a0d3c03bf7",
       "size": "32 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -1026,9 +1026,9 @@
       "region": "Africa",
       "filename": "zambia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/zambia/zambia_gmapsupp.img",
-      "md5": "4e5435007d080173c05ec560653b4235",
+      "md5": "058e8e63668efe7477c803e53fea718d",
       "size": "143 MB",
-      "build": "07.12.2026",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
@@ -1037,9 +1037,9 @@
       "region": "Africa",
       "filename": "zimbabwe_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/zimbabwe/zimbabwe_gmapsupp.img",
-      "md5": "726da5fc98b769b959ea1f0c45a65795",
-      "size": "92 MB",
-      "build": "02.11.2026",
+      "md5": "6e851f7f0b65663c73c07ae8605ec4ee",
+      "size": "94 MB",
+      "build": "14.12.2026",
       "status": "available"
     },
     {
