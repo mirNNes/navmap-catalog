@@ -227,9 +227,9 @@
       "region": "Europe",
       "filename": "hungary_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/hungary/hungary_gmapsupp.img",
-      "md5": "8b86265d54a681f191e2df2c41f3c520",
+      "md5": "f9822910eebcf079c05c75395d0efd26",
       "size": "208 MB",
-      "build": "12.12.2026",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -447,9 +447,9 @@
       "region": "Europe",
       "filename": "russian-federation_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/russian-federation/russian-federation_gmapsupp.img",
-      "md5": "8b7286268eb2231c8a547120d82e85e1",
-      "size": "2707 MB",
-      "build": "12.12.2026",
+      "md5": "c70e329a1a3a4ebfad676ac4c7e2f23d",
+      "size": "2713 MB",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -458,9 +458,9 @@
       "region": "Europe",
       "filename": "serbia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/serbia/serbia_gmapsupp.img",
-      "md5": "6b5a6ac5205b853d5aae6a6d46109056",
+      "md5": "8c7e0fcb0ca25dee671391ac3e94bcba",
       "size": "126 MB",
-      "build": "12.12.2026",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -469,9 +469,9 @@
       "region": "Europe",
       "filename": "slovakia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/slovakia/slovakia_gmapsupp.img",
-      "md5": "f9cbe142e272f28d46900d164f423275",
+      "md5": "31e23d1c0c2db17252b572ad147bdf4b",
       "size": "174 MB",
-      "build": "12.12.2026",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -480,9 +480,9 @@
       "region": "Europe",
       "filename": "slovenia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/slovenia/slovenia_gmapsupp.img",
-      "md5": "b4a94be20292337ffc5695b61f68f31b",
+      "md5": "6e071dab16e4ab779641dd5ade4fa8c6",
       "size": "134 MB",
-      "build": "12.12.2026",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -491,9 +491,9 @@
       "region": "Europe",
       "filename": "spain_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/spain/spain_gmapsupp.img",
-      "md5": "8fbdd3001449f978c68bad56b1bcc96d",
+      "md5": "4a0eeb075e1e7ad162d9c19439d73628",
       "size": "899 MB",
-      "build": "12.12.2026",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -502,9 +502,9 @@
       "region": "Europe",
       "filename": "sweden_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/sweden/sweden_gmapsupp.img",
-      "md5": "94047563b7536a57d07b507dfcc5d50a",
-      "size": "668 MB",
-      "build": "12.12.2026",
+      "md5": "1e92b2f395d0e7c5d8435fcbe51d84fb",
+      "size": "669 MB",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -806,9 +806,9 @@
       "region": "Asia",
       "filename": "russian-federation_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/russian-federation/russian-federation_gmapsupp.img",
-      "md5": "8b7286268eb2231c8a547120d82e85e1",
-      "size": "2707 MB",
-      "build": "12.12.2026",
+      "md5": "c70e329a1a3a4ebfad676ac4c7e2f23d",
+      "size": "2713 MB",
+      "build": "19.12.2026",
       "status": "available"
     },
     {
@@ -1015,9 +1015,9 @@
       "region": "Africa",
       "filename": "south-africa-and-lesotho_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/africa/south-africa-and-lesotho/south-africa-and-lesotho_gmapsupp.img",
-      "md5": "fce771f9912c64ff72f5c4719afa0f51",
+      "md5": "124e2aed5ef2c636b8e0cf1e34af8a0f",
       "size": "383 MB",
-      "build": "11.12.2026",
+      "build": "18.12.2026",
       "status": "available"
     },
     {
@@ -1136,9 +1136,9 @@
       "region": "North America",
       "filename": "us-midwest_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/us-midwest/us-midwest_gmapsupp.img",
-      "md5": "136c2239a8094fd122c3c8be05c9f786",
-      "size": "1886 MB",
-      "build": "06.11.2026",
+      "md5": "ff3624213a2f2fd405fcd7d1ac933d23",
+      "size": "1903 MB",
+      "build": "18.12.2026",
       "status": "available"
     },
     {
@@ -1147,9 +1147,9 @@
       "region": "North America",
       "filename": "us-northeast_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/us-northeast/us-northeast_gmapsupp.img",
-      "md5": "88a1a0ebc842177d14e93399a4a7f63e",
-      "size": "1075 MB",
-      "build": "11.12.2026",
+      "md5": "ec04a838a78202ba55840fa8775c1f32",
+      "size": "1076 MB",
+      "build": "18.12.2026",
       "status": "available"
     },
     {
@@ -1158,9 +1158,9 @@
       "region": "North America",
       "filename": "us-pacific_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/us-pacific/us-pacific_gmapsupp.img",
-      "md5": "dea1a51ed8aca06746d9ba936f9fb499",
+      "md5": "1b67d1aebde4fa1c56accc0d9fd42f9e",
       "size": "117 MB",
-      "build": "06.11.2026",
+      "build": "18.12.2026",
       "status": "available"
     },
     {
@@ -1169,9 +1169,9 @@
       "region": "North America",
       "filename": "us-south_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/us-south/us-south_gmapsupp.img",
-      "md5": "d4775df259d090603a634f803f37ad0d",
-      "size": "2951 MB",
-      "build": "27.11.2026",
+      "md5": "e4e5347384eb96f1d4b7faa30f898f21",
+      "size": "2959 MB",
+      "build": "18.12.2026",
       "status": "available"
     },
     {
@@ -1213,9 +1213,20 @@
       "region": "Australia & Oceania",
       "filename": "australia-oceania_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/australia-oceania/australia-oceania/australia-oceania_gmapsupp.img",
-      "md5": "e587718d97b4647b947942e39fe5b6b7",
-      "size": "997 MB",
-      "build": "11.12.2026",
+      "md5": "9dbe2e80b55f7ca21e77f09a62328759",
+      "size": "998 MB",
+      "build": "18.12.2026",
+      "status": "available"
+    },
+    {
+      "id": "africa-sao-tome-and-principe",
+      "country": "Sao Tome And Principe",
+      "region": "Africa",
+      "filename": "sao-tome-and-principe_gmapsupp.img",
+      "url": "https://www.userbeam.de/osm/maps/africa/sao-tome-and-principe/sao-tome-and-principe_gmapsupp.img",
+      "md5": "8333e998f41a19c41cf97c6a57ebacf7",
+      "size": "2 MB",
+      "build": "18.12.2026",
       "status": "available"
     }
   ]
