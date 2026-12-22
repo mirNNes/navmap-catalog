@@ -95,9 +95,9 @@
       "region": "Europe",
       "filename": "croatia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/croatia/croatia_gmapsupp.img",
-      "md5": "cfb35d7ed11245390ca5ee05b3c9eec2",
+      "md5": "7f723c18ab9b69033b28e4cb718692db",
       "size": "127 MB",
-      "build": "15.12.2026",
+      "build": "22.12.2026",
       "status": "available"
     },
     {
@@ -128,9 +128,9 @@
       "region": "Europe",
       "filename": "denmark_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/denmark/denmark_gmapsupp.img",
-      "md5": "a3e6f4112f5a8823fe54912beecbed3e",
-      "size": "249 MB",
-      "build": "15.12.2026",
+      "md5": "6cb106c0470c657ce32ad54196215c7b",
+      "size": "250 MB",
+      "build": "22.12.2026",
       "status": "available"
     },
     {
@@ -161,9 +161,9 @@
       "region": "Europe",
       "filename": "finland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/finland/finland_gmapsupp.img",
-      "md5": "ad5e63839102ce3d69d724b96893f385",
-      "size": "485 MB",
-      "build": "15.12.2026",
+      "md5": "459845354352096884442095b602fd07",
+      "size": "486 MB",
+      "build": "22.12.2026",
       "status": "available"
     },
     {
@@ -172,9 +172,9 @@
       "region": "Europe",
       "filename": "france_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/france/france_gmapsupp.img",
-      "md5": "7b4afd34a56a95a2387b180907916489",
-      "size": "2355 MB",
-      "build": "08.12.2026",
+      "md5": "0f23600bcba055c9743714332083561b",
+      "size": "2359 MB",
+      "build": "22.12.2026",
       "status": "available"
     },
     {
