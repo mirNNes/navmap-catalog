@@ -183,9 +183,9 @@
       "region": "Europe",
       "filename": "georgia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/georgia/georgia_gmapsupp.img",
-      "md5": "f0efba97dc4f503e8be77b83a2b4c9b5",
+      "md5": "288692d903ccb8aacbf9ed0937a8f3e5",
       "size": "65 MB",
-      "build": "16.12.2026",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
@@ -194,9 +194,9 @@
       "region": "Europe",
       "filename": "germany_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/germany/germany_gmapsupp.img",
-      "md5": "1f435c302ff0c320548be7dce86718c6",
-      "size": "2500 MB",
-      "build": "16.12.2026",
+      "md5": "9eb203b2d5905242e3e2ad920af91341",
+      "size": "2501 MB",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
@@ -205,9 +205,9 @@
       "region": "Europe",
       "filename": "great-britain_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/great-britain/great-britain_gmapsupp.img",
-      "md5": "0086f0e5857140e67358b95585489cfe",
-      "size": "1249 MB",
-      "build": "16.12.2026",
+      "md5": "d0574e8bc381b7fc1a7c244f98d744b1",
+      "size": "1250 MB",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
@@ -216,9 +216,9 @@
       "region": "Europe",
       "filename": "greece_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/greece/greece_gmapsupp.img",
-      "md5": "4dcbffe615e33779868191c595632302",
+      "md5": "bca3d9865ed49bb01caaf250e213d18c",
       "size": "214 MB",
-      "build": "16.12.2026",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
@@ -271,9 +271,9 @@
       "region": "Europe",
       "filename": "italy_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/italy/italy_gmapsupp.img",
-      "md5": "11990adeec12d70b32f6d8e255b8391b",
-      "size": "1203 MB",
-      "build": "16.12.2026",
+      "md5": "bfd9cefe4bd683ea5e892030902fa9ab",
+      "size": "1204 MB",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
@@ -685,9 +685,9 @@
       "region": "Asia",
       "filename": "japan_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/asia/japan/japan_gmapsupp.img",
-      "md5": "98a7a3ca2de86776f187695d2f9bccc0",
-      "size": "1547 MB",
-      "build": "16.12.2026",
+      "md5": "307b70c944c2a914d67d0cafb31ef32e",
+      "size": "1549 MB",
+      "build": "23.12.2026",
       "status": "available"
     },
     {
