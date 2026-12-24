@@ -326,9 +326,9 @@
       "region": "Europe",
       "filename": "luxembourg_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/luxembourg/luxembourg_gmapsupp.img",
-      "md5": "a08813781dba9ccecb122db1c58ba13a",
+      "md5": "38f3085027ab4a7b4b552c1eb446f414",
       "size": "24 MB",
-      "build": "17.12.2026",
+      "build": "24.12.2026",
       "status": "available"
     },
     {
@@ -392,9 +392,9 @@
       "region": "Europe",
       "filename": "netherlands_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/netherlands/netherlands_gmapsupp.img",
-      "md5": "8e12a64d38ea795b4da3c37115a2348e",
-      "size": "490 MB",
-      "build": "10.12.2026",
+      "md5": "349fdd0a443e43946bf2ccc546a449f0",
+      "size": "491 MB",
+      "build": "24.12.2026",
       "status": "available"
     },
     {
@@ -403,9 +403,9 @@
       "region": "Europe",
       "filename": "norway_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/norway/norway_gmapsupp.img",
-      "md5": "f12519055a0bed4a38ff4de79b3e5835",
+      "md5": "ae83d6f232c258c7cc847dc69a79b414",
       "size": "693 MB",
-      "build": "10.12.2026",
+      "build": "24.12.2026",
       "status": "available"
     },
     {
