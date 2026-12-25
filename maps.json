@@ -414,9 +414,9 @@
       "region": "Europe",
       "filename": "poland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/poland/poland_gmapsupp.img",
-      "md5": "184ff81d56703733461804a4a326a7a6",
-      "size": "1181 MB",
-      "build": "18.12.2026",
+      "md5": "77480aae6ea02d2579b9a4e1847fcbd4",
+      "size": "1182 MB",
+      "build": "25.12.2026",
       "status": "available"
     },
     {
@@ -425,9 +425,9 @@
       "region": "Europe",
       "filename": "portugal_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/portugal/portugal_gmapsupp.img",
-      "md5": "2f467cfe77f6d8eff899dad116c1e3ed",
+      "md5": "22103f99faa872010abd6c0f2847bcd6",
       "size": "264 MB",
-      "build": "18.12.2026",
+      "build": "25.12.2026",
       "status": "available"
     },
     {
@@ -436,9 +436,9 @@
       "region": "Europe",
       "filename": "romania_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/romania/romania_gmapsupp.img",
-      "md5": "a342712cc77122f8b53f4d3fb9fd55be",
+      "md5": "6d82c4667a078a4cfd71905890b3f850",
       "size": "217 MB",
-      "build": "18.12.2026",
+      "build": "25.12.2026",
       "status": "available"
     },
     {
@@ -1059,9 +1059,9 @@
       "region": "North America",
       "filename": "canada_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/north-america/canada/canada_gmapsupp.img",
-      "md5": "9becd229824573b5ef1b34660786b883",
-      "size": "2881 MB",
-      "build": "18.12.2026",
+      "md5": "7dde26801e994999f0b5afef10660e3d",
+      "size": "2879 MB",
+      "build": "25.12.2026",
       "status": "available"
     },
     {
