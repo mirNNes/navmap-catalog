@@ -29,9 +29,9 @@
       "region": "Europe",
       "filename": "austria_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/austria/austria_gmapsupp.img",
-      "md5": "e62244fb314b7de9428459a5aa3c2a68",
+      "md5": "049e2998592239640a86dc6f86d1a209",
       "size": "424 MB",
-      "build": "21.12.2026",
+      "build": "28.12.2026",
       "status": "available"
     },
     {
@@ -62,9 +62,9 @@
       "region": "Europe",
       "filename": "belgium_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/belgium/belgium_gmapsupp.img",
-      "md5": "2943e3b8663376d0deee77cb37f33598",
+      "md5": "f906565cf20cc4da9f5e4475596a3a59",
       "size": "287 MB",
-      "build": "21.12.2026",
+      "build": "28.12.2026",
       "status": "available"
     },
     {
@@ -84,9 +84,9 @@
       "region": "Europe",
       "filename": "bulgaria_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/bulgaria/bulgaria_gmapsupp.img",
-      "md5": "eb4d3b08fc47a8d1e35c9bf46f02647e",
-      "size": "120 MB",
-      "build": "21.12.2026",
+      "md5": "12dd318232ceeeca49cf896b9262b1b6",
+      "size": "121 MB",
+      "build": "28.12.2026",
       "status": "available"
     },
     {
@@ -117,9 +117,9 @@
       "region": "Europe",
       "filename": "czech-republic_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/czech-republic/czech-republic_gmapsupp.img",
-      "md5": "0a6944e9c57664f1fe05e7bb19968815",
-      "size": "394 MB",
-      "build": "21.12.2026",
+      "md5": "b9d1276e1b5f85ffada21323bae2eb59",
+      "size": "395 MB",
+      "build": "28.12.2026",
       "status": "available"
     },
     {
