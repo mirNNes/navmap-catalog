@@ -95,9 +95,9 @@
       "region": "Europe",
       "filename": "croatia_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/croatia/croatia_gmapsupp.img",
-      "md5": "7f723c18ab9b69033b28e4cb718692db",
+      "md5": "1afa76341410dcd91e71dcba8dfddd7c",
       "size": "127 MB",
-      "build": "22.12.2026",
+      "build": "29.12.2026",
       "status": "available"
     },
     {
@@ -128,9 +128,9 @@
       "region": "Europe",
       "filename": "denmark_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/denmark/denmark_gmapsupp.img",
-      "md5": "6cb106c0470c657ce32ad54196215c7b",
+      "md5": "6f6a099f621f5053cd587f3c44d633e0",
       "size": "250 MB",
-      "build": "22.12.2026",
+      "build": "29.12.2026",
       "status": "available"
     },
     {
@@ -161,9 +161,9 @@
       "region": "Europe",
       "filename": "finland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/finland/finland_gmapsupp.img",
-      "md5": "459845354352096884442095b602fd07",
+      "md5": "5e894571d936aa3d403a6eb6a59b27d7",
       "size": "486 MB",
-      "build": "22.12.2026",
+      "build": "29.12.2026",
       "status": "available"
     },
     {
@@ -172,9 +172,9 @@
       "region": "Europe",
       "filename": "france_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/france/france_gmapsupp.img",
-      "md5": "0f23600bcba055c9743714332083561b",
-      "size": "2359 MB",
-      "build": "22.12.2026",
+      "md5": "dee168e510c03ba7d13e3a044192319f",
+      "size": "2361 MB",
+      "build": "29.12.2026",
       "status": "available"
     },
     {
@@ -414,9 +414,9 @@
       "region": "Europe",
       "filename": "poland_gmapsupp.img",
       "url": "https://www.userbeam.de/osm/maps/europe/poland/poland_gmapsupp.img",
-      "md5": "77480aae6ea02d2579b9a4e1847fcbd4",
-      "size": "1182 MB",
-      "build": "25.12.2026",
+      "md5": "6c38e95a52ff554ac04d018e1b2d2141",
+      "size": "1183 MB",
+      "build": "29.12.2026",
       "status": "available"
     },
     {
